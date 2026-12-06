@@ -1,5 +1,11 @@
 # @jarsec/oxlint-config
 
+## 2.1.2
+
+### Patch Changes
+
+- 88caa39: fix(deps): update dependency oxfmt to v0.80.0
+
 ## 2.1.1
 
 ### Patch Changes
