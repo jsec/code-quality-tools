@@ -55,8 +55,7 @@
             "description": "TypeScript",
             "groupName": "typescript",
             "matchPackageNames": [
-                "typescript",
-                "@types/node"
+                "typescript"
             ]
         },
         {
