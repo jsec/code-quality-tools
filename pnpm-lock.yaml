@@ -211,7 +211,7 @@ importers:
         version: 7.0.2009
       turbo:
         specifier: latest
-        version: 2.11.14
+        version: 2.11.15
 
   packages/biome-config:
     devDependencies:
@@ -228,8 +228,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
       '@stylistic/eslint-plugin':
-        specifier: ^5.9.0
-        version: 5.10.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
+        specifier: ^6.0.0
+        version: 6.1.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(oxlint@1.95.0(oxlint-tsgolint@7.0.2009))
       '@tanstack/eslint-plugin-query':
         specifier: ^5.91.4
         version: 5.108.7(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
@@ -249,8 +249,8 @@ importers:
         specifier: ^5.6.0
         version: 5.14.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       eslint-plugin-unicorn:
-        specifier: ^76.0.0
-        version: 76.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
+        specifier: ^80.0.0
+        version: 80.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(typescript@6.0.3)
       globals:
         specifier: ^17.3.0
         version: 17.15.0
@@ -900,11 +900,17 @@ packages:
     resolution: {integrity: sha512-fCTuZK4QBa+39Oz9l4OGfJfz+GpwCp3AqO7Zch3to99xHPgstVsRFpeQ8LNd2o1Gv8raL2mCFwiaHh7bFSp5DQ==}
     engines: {node: '>=22'}
 
-  '@stylistic/eslint-plugin@5.10.0':
-    resolution: {integrity: sha512-nPK52ZHvot8Ju/0A4ucSX1dcPV2/1clx0kLcH5wDmrE4naKso7TUC/voUyU1O9OTKTrR6MYip6LP0ogEMQ9jPQ==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+  '@stylistic/eslint-plugin@6.1.0':
+    resolution: {integrity: sha512-U6X+5shXSFpniAR4Pi4O+ccDxscyky6obXKd+O5P8pGPkGwo4vTdsXynA0ldCi4lwpEPdDLtZbAsci+AnpMvXw==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
+      oxlint: ^1.55.0
+    peerDependenciesMeta:
+      eslint:
+        optional: true
+      oxlint:
+        optional: true
 
   '@tanstack/eslint-plugin-query@5.108.7':
     resolution: {integrity: sha512-acjT5n+B2hEy9tFcdMfOwldVh/qwlwocux+XeSRurxcIfhkclzhEVybYTx0casD8AkSNa6Blsjii4qe2faOr6A==}
@@ -920,33 +926,33 @@ packages:
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
 
-  '@turbo/darwin-64@2.11.14':
-    resolution: {integrity: sha512-ti7YYdhZf2RemBVwDAl1fp3GfpnmSX/mT6tfMzAroFhg6r/b4fB+bTUGLCH8sHDe4Bg2uy91mM4ASsrc84NDRg==}
+  '@turbo/darwin-64@2.11.15':
+    resolution: {integrity: sha512-blAnL9PI8FSDBWSRd29nj4ejSfNPC+jYN2cdJClvj+lS4DXESbwBdddelcykhVQ+W+KOctYFR7SoKCqB1hHwvw==}
     cpu: [x64]
     os: [darwin]
 
-  '@turbo/darwin-arm64@2.11.14':
-    resolution: {integrity: sha512-4kT3JrXkyn9DHvBmwkFJBxN1uz83cXoHl/JSlwyi2QADpVhb63Wj8ItRFNssOQcIl5siU44EL0eiXz7JIBQrng==}
+  '@turbo/darwin-arm64@2.11.15':
+    resolution: {integrity: sha512-LRTLVdZ9uW52yc7fSQnsvVM9Ka0eCM+BVjYoKzO2u0Z0lGKQUhgT6P4rKODKb+coMzv2Pw7IJbGOCM7CRfLYag==}
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/linux-64@2.11.14':
-    resolution: {integrity: sha512-AqmDeAQy8w4ABe4PQ9letFbE6OW/2VZu+O6yG9mxTPoXtc4kMR3sG6k4oJnzrt01bc7S5csVgxL80zqbp8NMOA==}
+  '@turbo/linux-64@2.11.15':
+    resolution: {integrity: sha512-SK5v/91F8fJ6ovOgprL8Fpxop4G9q4lobNrSDO4xxso5OnM1XG0GXqgH72o2rqQFOwKSkDhlwGcUY7NpvKfVNw==}
     cpu: [x64]
     os: [android, linux]
 
-  '@turbo/linux-arm64@2.11.14':
-    resolution: {integrity: sha512-iOWbqKASlqtE0hvOAgvdxZkAeC/oeZIzkGNpwjXFHZh+VpGo83PkB5e+LHY04f0/0xxOfCTD75fQ4QCKjGk6Mw==}
+  '@turbo/linux-arm64@2.11.15':
+    resolution: {integrity: sha512-ATzLQZg++jxMs4XUw1ogaYLtwodXOQRzEUif7xd69DakvfNo6lYJEgDwgcaVtLIGAXqLRt4eNIOtlhoeajzRww==}
     cpu: [arm64]
     os: [android, linux]
 
-  '@turbo/windows-64@2.11.14':
-    resolution: {integrity: sha512-Yg1b0RZLzcahJiaJKkYdPkFzZjrNBoffe+3moSXsXlHQQD5SW7hrn6xLhwtRdUCjK3wmQbaM9Dt/vKoNun2O5Q==}
+  '@turbo/windows-64@2.11.15':
+    resolution: {integrity: sha512-LgFkFZyL4rDuZ57EvRlnvTilvtel87yrlOmb/hhJzzeE4zxuFjzEWWB68jQ1K/pk0RgvLKI6lRl15hMiwSpDyg==}
     cpu: [x64]
     os: [win32]
 
-  '@turbo/windows-arm64@2.11.14':
-    resolution: {integrity: sha512-jPN+YTn5XkP7OY8Wh2qhdbF4XuBCFjIJDAwse2Vp3hHVCxGnosnKYr4bf7Mm1qECxWdeipFObb9WMhA3fvhEAA==}
+  '@turbo/windows-arm64@2.11.15':
+    resolution: {integrity: sha512-KV0AexqRhvcfoqTIf/ajlgshMa6pBNUENruU7rcU8ZBBmSsoiCpKYHOKKC1CykE7qTbyjVzX5tVpFn8NwNNOEg==}
     cpu: [arm64]
     os: [win32]
 
@@ -1258,6 +1264,10 @@ packages:
     resolution: {integrity: sha512-kxL7msIffSuh9aaFAMD7rxAIuTRMAHMeBtgHW2yUdWw732ZNh4MehkF2gdjvtdmikkaIP9bFDDJOPlsvm7avrA==}
     engines: {node: '>=20.19.0'}
 
+  entities@9.0.0:
+    resolution: {integrity: sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==}
+    engines: {node: '>=20.19.0'}
+
   env-paths@2.2.1:
     resolution: {integrity: sha512-+h1lkLKhZMTYjog1VEpJNG7NZJWcuc2DDk/qsqSTRRCOXiLjeQ1d1/udrUGhqMxUgAlwKNZ0cf2uqan5GLuS2A==}
     engines: {node: '>=6'}
@@ -1380,11 +1390,15 @@ packages:
       eslint:
         optional: true
 
-  eslint-plugin-unicorn@76.0.0:
-    resolution: {integrity: sha512-3ywJrCMHKYhcBP5yFzGaOOX3dY7+iR3hvpuoS/0EnhRFgVWLejly+t4fOdJvWQxJdHZl1C+QBW7hybXPDld4Pw==}
-    engines: {node: '>=22'}
+  eslint-plugin-unicorn@80.0.0:
+    resolution: {integrity: sha512-aHqSTSY0VglZtQfPrAJQiYNGJgOnI2O5+yuavD3oVXnToUL15kqIN/Dl10pAxpud2v/rrXSiepRaDlYuNxjlWg==}
+    engines: {node: '>=22.13'}
     peerDependencies:
       eslint: '>=10.4'
+      typescript: '*'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
 
   eslint-scope@9.1.2:
     resolution: {integrity: sha512-xS90H51cKw0jltxmvmHy2Iai1LIqrfbw57b79w/J7MfvDfkIkFZ+kj6zC3BjtUwh150HsSSdxXZcsuv72miDFQ==}
@@ -1393,10 +1407,6 @@ packages:
   eslint-visitor-keys@3.4.3:
     resolution: {integrity: sha512-wpc+LXeiyiisxPlEkUzU6svyS1frIO3Mgxj1fdy7Pm8Ygzguax2N3Fa/D/ag1WqbOprdI+uY6wMUl8/a2G+iag==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
-
-  eslint-visitor-keys@4.2.1:
-    resolution: {integrity: sha512-Uhdk5sfqcee/9H/rCOJikYz67o0a2Tw2hGRPOG2Y1R2dg7brRe1uG0yaNQDHu+TO/uQPF/5eCapvYSmHUjt7JQ==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   eslint-visitor-keys@5.0.1:
     resolution: {integrity: sha512-tD40eHxA35h0PEIZNeIjkHoDR4YjjJp34biM0mDvplBe//mB+IHCqHDGV7pxF+7MklTvighcCPPZC7ynWyjdTA==}
@@ -1411,10 +1421,6 @@ packages:
     peerDependenciesMeta:
       jiti:
         optional: true
-
-  espree@10.4.0:
-    resolution: {integrity: sha512-j6PAQ2uUr79PZhBjP5C5fhl8e39FmRnOjsD5lGnWrFU8i2G776tBK7+nP8KuQUTTyAZUwfQqXAgrVH5MbH9CYQ==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   espree@11.2.0:
     resolution: {integrity: sha512-7p3DrVEIopW1B1avAGLuCSh1jubc01H2JHc8B4qqGblmg5gI9yumBgACjWo4JlIc04ufug4xJ3SQI8HkS/Rgzw==}
@@ -1868,6 +1874,9 @@ packages:
     resolution: {integrity: sha512-1Y1A//QUXEZK7YKz+rD9WydcE1+EuPr6ZBgKecAB8tmoW6UFv0NREVJe1p+jRxtThkcbbKkfwIbWJe/IeE6m2Q==}
     engines: {node: '>=0.10.0'}
 
+  parse5@8.1.1:
+    resolution: {integrity: sha512-EcR/6WDcU7b2N3vQSxKALCk9lXGtUMQxXio008OEMBE0kavu/7JLfBEeFPzi43nMqVDSbEn3QCK+BMCc9zO//w==}
+
   path-exists@4.0.0:
     resolution: {integrity: sha512-ak9Qy5Q7jYb2Wwcey5Fpvg2KoAc/ZIhLSLOSBmRmygPsGwkVVt0fZa0qrtMz+m6tJTAHfZQ8FnmB4MG4LWy7/w==}
     engines: {node: '>=8'}
@@ -2069,8 +2078,8 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  turbo@2.11.14:
-    resolution: {integrity: sha512-Gbr1JioMrSQDTDOsDiyTslb5SHtmsoG51U9N10umeX/in6wvQL0Ph978WyMR1e4nc6L9j/xPFLdq/wMJRuEHbw==}
+  turbo@2.11.15:
+    resolution: {integrity: sha512-2nDMgdKFMaNHm7nqmtk7JDFXLOSG9EzAbSjdT1v1f9CZYAFg9l0tLtopDVpsZaOYPktJV5/ELqMJUjoUT3AGBQ==}
     hasBin: true
 
   type-check@0.4.0:
@@ -2701,15 +2710,16 @@ snapshots:
   '@simple-libs/stream-utils@2.0.0':
     optional: true
 
-  '@stylistic/eslint-plugin@5.10.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))':
+  '@stylistic/eslint-plugin@6.1.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(oxlint@1.95.0(oxlint-tsgolint@7.0.2009))':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
       '@typescript-eslint/types': 8.75.0
-      eslint: 10.16.0(jiti@2.7.0)(supports-color@7.2.0)
-      eslint-visitor-keys: 4.2.1
-      espree: 10.4.0
-      estraverse: 5.3.0
+      '@typescript-eslint/visitor-keys': 8.75.0
+      espree: 11.2.0
       picomatch: 4.0.7
+    optionalDependencies:
+      eslint: 10.16.0(jiti@2.7.0)(supports-color@7.2.0)
+      oxlint: 1.95.0(oxlint-tsgolint@7.0.2009)
 
   '@tanstack/eslint-plugin-query@5.108.7(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)':
     dependencies:
@@ -2730,22 +2740,22 @@ snapshots:
       - supports-color
       - typescript
 
-  '@turbo/darwin-64@2.11.14':
+  '@turbo/darwin-64@2.11.15':
     optional: true
 
-  '@turbo/darwin-arm64@2.11.14':
+  '@turbo/darwin-arm64@2.11.15':
     optional: true
 
-  '@turbo/linux-64@2.11.14':
+  '@turbo/linux-64@2.11.15':
     optional: true
 
-  '@turbo/linux-arm64@2.11.14':
+  '@turbo/linux-arm64@2.11.15':
     optional: true
 
-  '@turbo/windows-64@2.11.14':
+  '@turbo/windows-64@2.11.15':
     optional: true
 
-  '@turbo/windows-arm64@2.11.14':
+  '@turbo/windows-arm64@2.11.15':
     optional: true
 
   '@types/esrecurse@4.3.1': {}
@@ -3088,6 +3098,8 @@ snapshots:
 
   entities@8.1.0: {}
 
+  entities@9.0.0: {}
+
   env-paths@2.2.1:
     optional: true
 
@@ -3261,7 +3273,7 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  eslint-plugin-unicorn@76.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0)):
+  eslint-plugin-unicorn@80.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(typescript@6.0.3):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
       '@eslint/css-tree': 4.1.5
@@ -3277,6 +3289,7 @@ snapshots:
       identifier-regex: 1.1.0
       indent-string: 5.0.0
       is-builtin-module: 5.0.0
+      parse5: 8.1.1
       pluralize: 8.0.0
       quote-js-string: 0.1.0
       regjsparser: 0.13.4
@@ -3284,6 +3297,8 @@ snapshots:
       semver: 7.8.6
       strip-indent: 4.1.1
       yaml: 2.9.1
+    optionalDependencies:
+      typescript: 6.0.3
 
   eslint-scope@9.1.2:
     dependencies:
@@ -3293,8 +3308,6 @@ snapshots:
       estraverse: 5.3.0
 
   eslint-visitor-keys@3.4.3: {}
-
-  eslint-visitor-keys@4.2.1: {}
 
   eslint-visitor-keys@5.0.1: {}
 
@@ -3334,12 +3347,6 @@ snapshots:
       jiti: 2.7.0
     transitivePeerDependencies:
       - supports-color
-
-  espree@10.4.0:
-    dependencies:
-      acorn: 8.19.0
-      acorn-jsx: 5.3.2(acorn@8.19.0)
-      eslint-visitor-keys: 4.2.1
 
   espree@11.2.0:
     dependencies:
@@ -3810,6 +3817,10 @@ snapshots:
 
   parse-passwd@1.0.0: {}
 
+  parse5@8.1.1:
+    dependencies:
+      entities: 9.0.0
+
   path-exists@4.0.0: {}
 
   path-is-absolute@1.0.1: {}
@@ -3959,14 +3970,14 @@ snapshots:
 
   tslib@2.9.1: {}
 
-  turbo@2.11.14:
+  turbo@2.11.15:
     optionalDependencies:
-      '@turbo/darwin-64': 2.11.14
-      '@turbo/darwin-arm64': 2.11.14
-      '@turbo/linux-64': 2.11.14
-      '@turbo/linux-arm64': 2.11.14
-      '@turbo/windows-64': 2.11.14
-      '@turbo/windows-arm64': 2.11.14
+      '@turbo/darwin-64': 2.11.15
+      '@turbo/darwin-arm64': 2.11.15
+      '@turbo/linux-64': 2.11.15
+      '@turbo/linux-arm64': 2.11.15
+      '@turbo/windows-64': 2.11.15
+      '@turbo/windows-arm64': 2.11.15
 
   type-check@0.4.0:
     dependencies:
